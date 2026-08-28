@@ -1,0 +1,1742 @@
+{
+  "system": "foresite-cv",
+  "timestamp": "2026-08-28T09:13:38.583305",
+  "status": "operational",
+  "camera": {
+    "status": "active"
+  },
+  "detections": {
+    "people_visible": 0,
+    "boxes_visible": 5
+  },
+  "zones": {
+    "loading": {
+      "people": 0,
+      "boxes": 0
+    },
+    "processing": {
+      "people": 0,
+      "boxes": 2
+    },
+    "storage": {
+      "people": 0,
+      "boxes": 3
+    }
+  },
+  "flow": {
+    "loading_to_processing": 6,
+    "processing_to_storage": 17,
+    "active_journeys": 134,
+    "completed_journeys": 17,
+    "average_journey_seconds": 19.31,
+    "recent_events": [
+      {
+        "type": "BOX JOURNEY COMPLETED",
+        "box_id": 2035,
+        "from": "PROCESSING",
+        "to": "STORAGE",
+        "timestamp": "2026-08-28T09:13:37.762509",
+        "journey_time_seconds": 3.4660189151763916
+      },
+      {
+        "type": "BOX JOURNEY COMPLETED",
+        "box_id": 1707,
+        "from": "PROCESSING",
+        "to": "STORAGE",
+        "timestamp": "2026-08-28T09:12:44.606438",
+        "journey_time_seconds": 7.0947794914245605
+      },
+      {
+        "type": "BOX JOURNEY COMPLETED",
+        "box_id": 1579,
+        "from": "PROCESSING",
+        "to": "STORAGE",
+        "timestamp": "2026-08-28T09:12:19.199290",
+        "journey_time_seconds": 1.8372678756713867
+      },
+      {
+        "type": "BOX JOURNEY COMPLETED",
+        "box_id": 1573,
+        "from": "PROCESSING",
+        "to": "STORAGE",
+        "timestamp": "2026-08-28T09:12:18.600601",
+        "journey_time_seconds": 2.0631356239318848
+      },
+      {
+        "type": "BOX JOURNEY COMPLETED",
+        "box_id": 1503,
+        "from": "PROCESSING",
+        "to": "STORAGE",
+        "timestamp": "2026-08-28T09:12:13.672237",
+        "journey_time_seconds": 18.841447830200195
+      },
+      {
+        "type": "BOX JOURNEY COMPLETED",
+        "box_id": 1339,
+        "from": "PROCESSING",
+        "to": "STORAGE",
+        "timestamp": "2026-08-28T09:12:11.616625",
+        "journey_time_seconds": 28.642430782318115
+      },
+      {
+        "type": "BOX JOURNEY COMPLETED",
+        "box_id": 1451,
+        "from": "PROCESSING",
+        "to": "STORAGE",
+        "timestamp": "2026-08-28T09:12:07.376845",
+        "journey_time_seconds": 24.211149215698242
+      },
+      {
+        "type": "BOX JOURNEY COMPLETED",
+        "box_id": 1345,
+        "from": "PROCESSING",
+        "to": "STORAGE",
+        "timestamp": "2026-08-28T09:12:05.973073",
+        "journey_time_seconds": 22.807376384735107
+      },
+      {
+        "type": "BOX JOURNEY COMPLETED",
+        "box_id": 1354,
+        "from": "PROCESSING",
+        "to": "STORAGE",
+        "timestamp": "2026-08-28T09:12:02.654156",
+        "journey_time_seconds": 18.866838216781616
+      },
+      {
+        "type": "BOX MOVED TO PROCESSING",
+        "box_id": 1411,
+        "from": "LOADING",
+        "to": "PROCESSING",
+        "timestamp": "2026-08-28T09:12:02.047333",
+        "journey_time_seconds": null
+      }
+    ]
+  },
+  "events": [],
+  "objects": [
+    {
+      "object_id": 24,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:07:03.945107"
+        }
+      ],
+      "dwell_time_seconds": 394.64
+    },
+    {
+      "object_id": 60,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:07:05.284075"
+        }
+      ],
+      "dwell_time_seconds": 393.3
+    },
+    {
+      "object_id": 64,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:07:03.945107"
+        }
+      ],
+      "dwell_time_seconds": 394.64
+    },
+    {
+      "object_id": 65,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:07:05.472819"
+        }
+      ],
+      "dwell_time_seconds": 393.11
+    },
+    {
+      "object_id": 70,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:07:03.314702"
+        }
+      ],
+      "dwell_time_seconds": 395.27
+    },
+    {
+      "object_id": 91,
+      "object_type": "cardboard_box",
+      "current_zone": "LOADING",
+      "journey": [
+        {
+          "zone": "LOADING",
+          "entered_at": "2026-08-28T09:07:10.134806"
+        }
+      ],
+      "dwell_time_seconds": 388.45
+    },
+    {
+      "object_id": 102,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:07:06.437036"
+        }
+      ],
+      "dwell_time_seconds": 392.15
+    },
+    {
+      "object_id": 116,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:07:14.223835"
+        }
+      ],
+      "dwell_time_seconds": 384.36
+    },
+    {
+      "object_id": 138,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:07:15.560151"
+        }
+      ],
+      "dwell_time_seconds": 383.02
+    },
+    {
+      "object_id": 139,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:07:19.198736"
+        }
+      ],
+      "dwell_time_seconds": 379.38
+    },
+    {
+      "object_id": 157,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:07:30.838730"
+        }
+      ],
+      "dwell_time_seconds": 367.74
+    },
+    {
+      "object_id": 182,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:07:29.902543"
+        }
+      ],
+      "dwell_time_seconds": 368.68
+    },
+    {
+      "object_id": 186,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:07:34.864400"
+        }
+      ],
+      "dwell_time_seconds": 363.72
+    },
+    {
+      "object_id": 194,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:07:36.041468"
+        }
+      ],
+      "dwell_time_seconds": 362.54
+    },
+    {
+      "object_id": 230,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:07:12.271643"
+        }
+      ],
+      "dwell_time_seconds": 386.31
+    },
+    {
+      "object_id": 220,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:07:40.823568"
+        }
+      ],
+      "dwell_time_seconds": 357.76
+    },
+    {
+      "object_id": 247,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:07:42.076278"
+        }
+      ],
+      "dwell_time_seconds": 356.51
+    },
+    {
+      "object_id": 227,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:07:40.435120"
+        }
+      ],
+      "dwell_time_seconds": 358.15
+    },
+    {
+      "object_id": 248,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:07:42.280910"
+        }
+      ],
+      "dwell_time_seconds": 356.3
+    },
+    {
+      "object_id": 252,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:07:42.711467"
+        }
+      ],
+      "dwell_time_seconds": 355.87
+    },
+    {
+      "object_id": 253,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:07:42.711467"
+        }
+      ],
+      "dwell_time_seconds": 355.87
+    },
+    {
+      "object_id": 281,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:07:43.179137"
+        }
+      ],
+      "dwell_time_seconds": 355.4
+    },
+    {
+      "object_id": 271,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:07:50.447054"
+        }
+      ],
+      "dwell_time_seconds": 348.14
+    },
+    {
+      "object_id": 285,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:07:51.229665"
+        }
+      ],
+      "dwell_time_seconds": 347.35
+    },
+    {
+      "object_id": 244,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:07:40.253557"
+        }
+      ],
+      "dwell_time_seconds": 358.33
+    },
+    {
+      "object_id": 342,
+      "object_type": "cardboard_box",
+      "current_zone": "LOADING",
+      "journey": [
+        {
+          "zone": "LOADING",
+          "entered_at": "2026-08-28T09:07:54.761771"
+        }
+      ],
+      "dwell_time_seconds": 343.82
+    },
+    {
+      "object_id": 347,
+      "object_type": "cardboard_box",
+      "current_zone": "LOADING",
+      "journey": [
+        {
+          "zone": "LOADING",
+          "entered_at": "2026-08-28T09:07:54.944407"
+        }
+      ],
+      "dwell_time_seconds": 343.64
+    },
+    {
+      "object_id": 365,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:07:54.944407"
+        }
+      ],
+      "dwell_time_seconds": 343.64
+    },
+    {
+      "object_id": 336,
+      "object_type": "cardboard_box",
+      "current_zone": "LOADING",
+      "journey": [
+        {
+          "zone": "LOADING",
+          "entered_at": "2026-08-28T09:07:54.761771"
+        }
+      ],
+      "dwell_time_seconds": 343.82
+    },
+    {
+      "object_id": 379,
+      "object_type": "cardboard_box",
+      "current_zone": "LOADING",
+      "journey": [
+        {
+          "zone": "LOADING",
+          "entered_at": "2026-08-28T09:07:59.150148"
+        }
+      ],
+      "dwell_time_seconds": 339.43
+    },
+    {
+      "object_id": 393,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:08:02.976852"
+        }
+      ],
+      "dwell_time_seconds": 335.61
+    },
+    {
+      "object_id": 411,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:08:08.553968"
+        }
+      ],
+      "dwell_time_seconds": 330.03
+    },
+    {
+      "object_id": 420,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "LOADING",
+          "entered_at": "2026-08-28T09:07:55.521440"
+        },
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:08:26.210876"
+        }
+      ],
+      "dwell_time_seconds": 312.37
+    },
+    {
+      "object_id": 422,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:07:54.944407"
+        }
+      ],
+      "dwell_time_seconds": 343.64
+    },
+    {
+      "object_id": 423,
+      "object_type": "cardboard_box",
+      "current_zone": "LOADING",
+      "journey": [
+        {
+          "zone": "LOADING",
+          "entered_at": "2026-08-28T09:08:15.159287"
+        }
+      ],
+      "dwell_time_seconds": 323.42
+    },
+    {
+      "object_id": 437,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:08:19.761291"
+        }
+      ],
+      "dwell_time_seconds": 318.82
+    },
+    {
+      "object_id": 475,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:08:32.576723"
+        }
+      ],
+      "dwell_time_seconds": 306.01
+    },
+    {
+      "object_id": 480,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:08:34.400584"
+        }
+      ],
+      "dwell_time_seconds": 304.18
+    },
+    {
+      "object_id": 482,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:08:35.974016"
+        }
+      ],
+      "dwell_time_seconds": 302.61
+    },
+    {
+      "object_id": 500,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:08:30.765543"
+        }
+      ],
+      "dwell_time_seconds": 307.82
+    },
+    {
+      "object_id": 507,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:08:32.376974"
+        }
+      ],
+      "dwell_time_seconds": 306.21
+    },
+    {
+      "object_id": 511,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "LOADING",
+          "entered_at": "2026-08-28T09:08:40.165039"
+        },
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:08:43.038067"
+        }
+      ],
+      "dwell_time_seconds": 295.55
+    },
+    {
+      "object_id": 520,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:08:40.165039"
+        }
+      ],
+      "dwell_time_seconds": 298.42
+    },
+    {
+      "object_id": 527,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:08:42.386667"
+        }
+      ],
+      "dwell_time_seconds": 296.2
+    },
+    {
+      "object_id": 532,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:08:43.696782"
+        }
+      ],
+      "dwell_time_seconds": 294.89
+    },
+    {
+      "object_id": 543,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:08:31.160317"
+        }
+      ],
+      "dwell_time_seconds": 307.42
+    },
+    {
+      "object_id": 556,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:09:00.656172"
+        }
+      ],
+      "dwell_time_seconds": 277.93
+    },
+    {
+      "object_id": 564,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:09:01.144559"
+        }
+      ],
+      "dwell_time_seconds": 277.44
+    },
+    {
+      "object_id": 566,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:09:01.144559"
+        }
+      ],
+      "dwell_time_seconds": 277.44
+    },
+    {
+      "object_id": 620,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:09:19.650198"
+        }
+      ],
+      "dwell_time_seconds": 258.93
+    },
+    {
+      "object_id": 628,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:09:20.332190"
+        }
+      ],
+      "dwell_time_seconds": 258.25
+    },
+    {
+      "object_id": 630,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:09:20.650977"
+        }
+      ],
+      "dwell_time_seconds": 257.93
+    },
+    {
+      "object_id": 670,
+      "object_type": "cardboard_box",
+      "current_zone": "LOADING",
+      "journey": [
+        {
+          "zone": "LOADING",
+          "entered_at": "2026-08-28T09:09:23.730420"
+        }
+      ],
+      "dwell_time_seconds": 254.85
+    },
+    {
+      "object_id": 672,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:09:23.730420"
+        }
+      ],
+      "dwell_time_seconds": 254.85
+    },
+    {
+      "object_id": 685,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:09:20.332190"
+        }
+      ],
+      "dwell_time_seconds": 258.25
+    },
+    {
+      "object_id": 688,
+      "object_type": "cardboard_box",
+      "current_zone": "LOADING",
+      "journey": [
+        {
+          "zone": "LOADING",
+          "entered_at": "2026-08-28T09:09:23.730420"
+        }
+      ],
+      "dwell_time_seconds": 254.85
+    },
+    {
+      "object_id": 673,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:09:26.022454"
+        }
+      ],
+      "dwell_time_seconds": 252.56
+    },
+    {
+      "object_id": 740,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:09:26.329568"
+        }
+      ],
+      "dwell_time_seconds": 252.25
+    },
+    {
+      "object_id": 776,
+      "object_type": "cardboard_box",
+      "current_zone": "LOADING",
+      "journey": [
+        {
+          "zone": "LOADING",
+          "entered_at": "2026-08-28T09:09:33.411962"
+        }
+      ],
+      "dwell_time_seconds": 245.17
+    },
+    {
+      "object_id": 780,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:09:20.008348"
+        }
+      ],
+      "dwell_time_seconds": 258.57
+    },
+    {
+      "object_id": 789,
+      "object_type": "cardboard_box",
+      "current_zone": "LOADING",
+      "journey": [
+        {
+          "zone": "LOADING",
+          "entered_at": "2026-08-28T09:09:32.428914"
+        }
+      ],
+      "dwell_time_seconds": 246.15
+    },
+    {
+      "object_id": 809,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:09:30.405472"
+        }
+      ],
+      "dwell_time_seconds": 248.18
+    },
+    {
+      "object_id": 812,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:09:39.172888"
+        }
+      ],
+      "dwell_time_seconds": 239.41
+    },
+    {
+      "object_id": 821,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:09:39.705311"
+        }
+      ],
+      "dwell_time_seconds": 238.88
+    },
+    {
+      "object_id": 832,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:09:30.982750"
+        }
+      ],
+      "dwell_time_seconds": 247.6
+    },
+    {
+      "object_id": 868,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:09:51.121880"
+        }
+      ],
+      "dwell_time_seconds": 227.46
+    },
+    {
+      "object_id": 870,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:09:41.772187"
+        }
+      ],
+      "dwell_time_seconds": 236.81
+    },
+    {
+      "object_id": 896,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:09:59.570102"
+        }
+      ],
+      "dwell_time_seconds": 219.01
+    },
+    {
+      "object_id": 908,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:10:02.141639"
+        }
+      ],
+      "dwell_time_seconds": 216.44
+    },
+    {
+      "object_id": 915,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:10:07.971335"
+        }
+      ],
+      "dwell_time_seconds": 210.61
+    },
+    {
+      "object_id": 859,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:09:47.434916"
+        }
+      ],
+      "dwell_time_seconds": 231.15
+    },
+    {
+      "object_id": 965,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:10:23.237826"
+        }
+      ],
+      "dwell_time_seconds": 195.35
+    },
+    {
+      "object_id": 966,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:10:23.462817"
+        }
+      ],
+      "dwell_time_seconds": 195.12
+    },
+    {
+      "object_id": 972,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:10:24.532784"
+        }
+      ],
+      "dwell_time_seconds": 194.05
+    },
+    {
+      "object_id": 981,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:10:25.169018"
+        }
+      ],
+      "dwell_time_seconds": 193.41
+    },
+    {
+      "object_id": 998,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:10:26.235682"
+        }
+      ],
+      "dwell_time_seconds": 192.35
+    },
+    {
+      "object_id": 1046,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:10:25.599130"
+        }
+      ],
+      "dwell_time_seconds": 192.98
+    },
+    {
+      "object_id": 1067,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:10:23.237826"
+        }
+      ],
+      "dwell_time_seconds": 195.35
+    },
+    {
+      "object_id": 1009,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:10:28.582256"
+        }
+      ],
+      "dwell_time_seconds": 190.0
+    },
+    {
+      "object_id": 1071,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:10:33.029669"
+        }
+      ],
+      "dwell_time_seconds": 185.55
+    },
+    {
+      "object_id": 1077,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:10:35.362193"
+        }
+      ],
+      "dwell_time_seconds": 183.22
+    },
+    {
+      "object_id": 1081,
+      "object_type": "cardboard_box",
+      "current_zone": "LOADING",
+      "journey": [
+        {
+          "zone": "LOADING",
+          "entered_at": "2026-08-28T09:10:36.043362"
+        }
+      ],
+      "dwell_time_seconds": 182.54
+    },
+    {
+      "object_id": 1118,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:10:39.103512"
+        }
+      ],
+      "dwell_time_seconds": 179.48
+    },
+    {
+      "object_id": 1119,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:10:39.103512"
+        }
+      ],
+      "dwell_time_seconds": 179.48
+    },
+    {
+      "object_id": 1121,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:10:39.103512"
+        }
+      ],
+      "dwell_time_seconds": 179.48
+    },
+    {
+      "object_id": 1128,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:10:39.722934"
+        }
+      ],
+      "dwell_time_seconds": 178.86
+    },
+    {
+      "object_id": 1160,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:10:28.582256"
+        }
+      ],
+      "dwell_time_seconds": 190.0
+    },
+    {
+      "object_id": 1178,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:10:48.951582"
+        }
+      ],
+      "dwell_time_seconds": 169.63
+    },
+    {
+      "object_id": 1215,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:11:00.174457"
+        }
+      ],
+      "dwell_time_seconds": 158.41
+    },
+    {
+      "object_id": 1216,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:10:43.642920"
+        }
+      ],
+      "dwell_time_seconds": 174.94
+    },
+    {
+      "object_id": 1225,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:11:10.914497"
+        }
+      ],
+      "dwell_time_seconds": 147.67
+    },
+    {
+      "object_id": 1283,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:11:36.135684"
+        }
+      ],
+      "dwell_time_seconds": 122.45
+    },
+    {
+      "object_id": 1285,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:11:36.135684"
+        }
+      ],
+      "dwell_time_seconds": 122.45
+    },
+    {
+      "object_id": 1286,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:11:36.135684"
+        }
+      ],
+      "dwell_time_seconds": 122.45
+    },
+    {
+      "object_id": 1292,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:11:35.936725"
+        }
+      ],
+      "dwell_time_seconds": 122.65
+    },
+    {
+      "object_id": 1305,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:11:37.382507"
+        }
+      ],
+      "dwell_time_seconds": 121.2
+    },
+    {
+      "object_id": 1309,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:11:37.794021"
+        }
+      ],
+      "dwell_time_seconds": 120.79
+    },
+    {
+      "object_id": 1310,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:11:37.794021"
+        }
+      ],
+      "dwell_time_seconds": 120.79
+    },
+    {
+      "object_id": 1317,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:11:37.595034"
+        }
+      ],
+      "dwell_time_seconds": 120.99
+    },
+    {
+      "object_id": 1371,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:11:52.259836"
+        }
+      ],
+      "dwell_time_seconds": 106.32
+    },
+    {
+      "object_id": 1415,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "LOADING",
+          "entered_at": "2026-08-28T09:11:45.174618"
+        },
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:11:50.636384"
+        }
+      ],
+      "dwell_time_seconds": 107.95
+    },
+    {
+      "object_id": 1424,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:12:03.872594"
+        }
+      ],
+      "dwell_time_seconds": 94.71
+    },
+    {
+      "object_id": 1446,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:12:06.984874"
+        }
+      ],
+      "dwell_time_seconds": 91.6
+    },
+    {
+      "object_id": 1453,
+      "object_type": "cardboard_box",
+      "current_zone": "LOADING",
+      "journey": [
+        {
+          "zone": "LOADING",
+          "entered_at": "2026-08-28T09:12:07.182022"
+        }
+      ],
+      "dwell_time_seconds": 91.4
+    },
+    {
+      "object_id": 1454,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "LOADING",
+          "entered_at": "2026-08-28T09:10:49.599980"
+        },
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:10:52.318429"
+        }
+      ],
+      "dwell_time_seconds": 166.26
+    },
+    {
+      "object_id": 1534,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:12:07.585630"
+        }
+      ],
+      "dwell_time_seconds": 91.0
+    },
+    {
+      "object_id": 1562,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:12:14.296563"
+        }
+      ],
+      "dwell_time_seconds": 84.29
+    },
+    {
+      "object_id": 1564,
+      "object_type": "cardboard_box",
+      "current_zone": "LOADING",
+      "journey": [
+        {
+          "zone": "LOADING",
+          "entered_at": "2026-08-28T09:12:15.704821"
+        }
+      ],
+      "dwell_time_seconds": 82.88
+    },
+    {
+      "object_id": 1614,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:12:23.917371"
+        }
+      ],
+      "dwell_time_seconds": 74.67
+    },
+    {
+      "object_id": 1685,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:12:19.600718"
+        }
+      ],
+      "dwell_time_seconds": 78.98
+    },
+    {
+      "object_id": 1721,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:12:39.592930"
+        }
+      ],
+      "dwell_time_seconds": 58.99
+    },
+    {
+      "object_id": 1750,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:12:20.005495"
+        }
+      ],
+      "dwell_time_seconds": 78.58
+    },
+    {
+      "object_id": 1764,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:12:15.704821"
+        }
+      ],
+      "dwell_time_seconds": 82.88
+    },
+    {
+      "object_id": 1795,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:12:47.900500"
+        }
+      ],
+      "dwell_time_seconds": 50.68
+    },
+    {
+      "object_id": 1815,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:12:53.905740"
+        }
+      ],
+      "dwell_time_seconds": 44.68
+    },
+    {
+      "object_id": 1819,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:13:00.500108"
+        }
+      ],
+      "dwell_time_seconds": 38.08
+    },
+    {
+      "object_id": 1823,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:13:03.616720"
+        }
+      ],
+      "dwell_time_seconds": 34.97
+    },
+    {
+      "object_id": 1890,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:13:09.580569"
+        }
+      ],
+      "dwell_time_seconds": 29.0
+    },
+    {
+      "object_id": 1892,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:13:09.580569"
+        }
+      ],
+      "dwell_time_seconds": 29.0
+    },
+    {
+      "object_id": 1899,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:13:12.817166"
+        }
+      ],
+      "dwell_time_seconds": 25.77
+    },
+    {
+      "object_id": 1928,
+      "object_type": "cardboard_box",
+      "current_zone": "LOADING",
+      "journey": [
+        {
+          "zone": "LOADING",
+          "entered_at": "2026-08-28T09:13:23.425511"
+        }
+      ],
+      "dwell_time_seconds": 15.16
+    },
+    {
+      "object_id": 1936,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:13:18.447376"
+        }
+      ],
+      "dwell_time_seconds": 20.14
+    },
+    {
+      "object_id": 1946,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:12:44.394647"
+        }
+      ],
+      "dwell_time_seconds": 54.19
+    },
+    {
+      "object_id": 1962,
+      "object_type": "cardboard_box",
+      "current_zone": "LOADING",
+      "journey": [
+        {
+          "zone": "LOADING",
+          "entered_at": "2026-08-28T09:13:28.258310"
+        }
+      ],
+      "dwell_time_seconds": 10.32
+    },
+    {
+      "object_id": 1975,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:13:28.865459"
+        }
+      ],
+      "dwell_time_seconds": 9.72
+    },
+    {
+      "object_id": 1978,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:13:07.512505"
+        }
+      ],
+      "dwell_time_seconds": 31.07
+    },
+    {
+      "object_id": 1944,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:12:50.668797"
+        }
+      ],
+      "dwell_time_seconds": 47.91
+    },
+    {
+      "object_id": 1867,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:11:47.571771"
+        }
+      ],
+      "dwell_time_seconds": 111.01
+    },
+    {
+      "object_id": 1707,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:13:28.258310"
+        }
+      ],
+      "dwell_time_seconds": 10.32
+    },
+    {
+      "object_id": 2000,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:13:28.258310"
+        }
+      ],
+      "dwell_time_seconds": 10.32
+    },
+    {
+      "object_id": 2006,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:13:31.544404"
+        }
+      ],
+      "dwell_time_seconds": 7.04
+    },
+    {
+      "object_id": 2012,
+      "object_type": "cardboard_box",
+      "current_zone": "PROCESSING",
+      "journey": [
+        {
+          "zone": "PROCESSING",
+          "entered_at": "2026-08-28T09:13:29.693862"
+        }
+      ],
+      "dwell_time_seconds": 8.89
+    },
+    {
+      "object_id": 2027,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:13:32.351744"
+        }
+      ],
+      "dwell_time_seconds": 6.23
+    },
+    {
+      "object_id": 2051,
+      "object_type": "cardboard_box",
+      "current_zone": "STORAGE",
+      "journey": [
+        {
+          "zone": "STORAGE",
+          "entered_at": "2026-08-28T09:13:33.599025"
+        }
+      ],
+      "dwell_time_seconds": 4.98
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Training images / datasets
+package_images/
+
+# AI model weights
+*.pt
+*.pth
+*.onnx
+
+# Generated files
+*.log
