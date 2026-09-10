@@ -1,0 +1,183 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b0f14;
+    color: #f5f7fa;
+}
+
+.app {
+    min-height: 100vh;
+}
+
+header {
+    height: 80px;
+    padding: 0 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid #202731;
+
+    background: #10151c;
+}
+
+header h1 {
+    margin: 0;
+    letter-spacing: 3px;
+}
+
+header p {
+    margin: 5px 0 0;
+    color: #8d98a7;
+}
+
+.status {
+    font-weight: bold;
+}
+
+main {
+    padding: 35px 40px;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+.metrics {
+    display: flex;
+    gap: 20px;
+}
+
+.metric {
+    width: 220px;
+
+    padding: 25px;
+
+    background: #121922;
+
+    border: 1px solid #222c38;
+
+    border-radius: 10px;
+}
+
+.metric span {
+    color: #8d98a7;
+}
+
+.metric strong {
+    display: block;
+
+    font-size: 40px;
+
+    margin-top: 10px;
+}
+
+.zones {
+    display: flex;
+    gap: 20px;
+}
+
+.zone {
+    flex: 1;
+
+    padding: 25px;
+
+    background: #121922;
+
+    border: 1px solid #222c38;
+
+    border-radius: 10px;
+}
+
+.zone h3 {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.zone p {
+    color: #aab4c0;
+}
+
+.events {
+    padding: 20px;
+
+    background: #121922;
+
+    border: 1px solid #222c38;
+
+    border-radius: 10px;
+}
+
+.event {
+    padding: 15px;
+
+    border-bottom: 1px solid #252e38;
+}
+
+.error {
+    margin: 40px;
+    padding: 20px;
+
+    background: #301818;
+
+    border: 1px solid #713232;
+
+    border-radius: 8px;
+}
+
+.operational-status {
+    padding: 20px;
+    margin-bottom: 24px;
+    border-radius: 12px;
+    border: 1px solid;
+}
+
+.operational-status span {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.operational-status h3 {
+    margin: 8px 0;
+    font-size: 24px;
+}
+
+.operational-status p {
+    margin: 0 0 10px;
+}
+
+.operational-status small {
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+/* Normal */
+.operational-status.normal {
+    border-color: #22c55e;
+}
+
+/* Attention */
+.operational-status.attention {
+    border-color: #eab308;
+}
+
+/* Warning */
+.operational-status.warning {
+    border-color: #f97316;
+}
+
+/* Critical */
+.operational-status.critical {
+    border-color: #ef4444;
+}
