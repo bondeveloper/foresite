@@ -181,3 +181,101 @@ h2 {
 .operational-status.critical {
     border-color: #ef4444;
 }
+
+.zone {
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.zone.normal {
+    border-color: #22c55e;
+}
+
+.zone.idle {
+    border-color: #eab308;
+}
+
+.zone.warning {
+    border-color: #f97316;
+}
+
+.zone.critical {
+    border-color: #ef4444;
+}
+
+.zone-status {
+    margin-top: 12px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.zone-event {
+    margin-top: 8px;
+    font-size: 13px;
+}
+.flow-section {
+    margin-top: 30px;
+}
+
+.flow-path {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 16px;
+}
+
+.flow-zone {
+    flex: 1;
+    padding: 20px;
+    border: 1px solid #333;
+    border-radius: 12px;
+}
+
+.flow-zone span {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.flow-zone strong {
+    display: block;
+    font-size: 28px;
+    margin: 8px 0;
+}
+
+.flow-zone small {
+    font-size: 12px;
+}
+
+.flow-arrow {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.flow-metrics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-top: 14px;
+}
+
+.flow-metrics > div {
+    padding: 16px;
+    border: 1px solid #333;
+    border-radius: 10px;
+}
+
+.flow-metrics span {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.flow-metrics strong {
+    display: block;
+    font-size: 24px;
+    margin-top: 6px;
+}

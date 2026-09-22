@@ -1,6 +1,6 @@
 {
   "system": "foresite-cv",
-  "timestamp": "2026-09-10T10:33:40.886109",
+  "timestamp": "2026-09-22T10:09:47.926024",
   "status": "monitor_operations",
   "operational_status": {
     "status": "ATTENTION",
@@ -43,7 +43,13 @@
       "type": "LOADING ZONE IDLE",
       "severity": "LOW",
       "description": "No activity detected in Loading.",
-      "duration_seconds": 332.71
+      "duration_seconds": 128.16
+    },
+    {
+      "type": "STORAGE ZONE IDLE",
+      "severity": "LOW",
+      "description": "No activity detected in Storage.",
+      "duration_seconds": 128.99
     }
   ],
   "objects": []
